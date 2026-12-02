@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/ckbiobank/ckbiobank.r-universe.dev
 	branch = HEAD
+[submodule "ckbplotr"]
+	path = ckbplotr
+	url = https://github.com/ckbiobank/ckbplotr
 [submodule "ckbtools"]
 	path = ckbtools
 	url = https://github.com/ckbiobank/ckbtools
